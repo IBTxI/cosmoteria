@@ -2,13 +2,13 @@
   "latest": "CM.001-SNAPSHOT-2",
   "versions": [
     {
-      "id": "CM.001-SNAPSHOT-1",
-      "released": "2026-12-27",
+      "id": "CM.001-SNAPSHOT-2",
+      "released": "2026-12-29",
       "java": 17,
       "game": {
-        "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-1.jar",
-        "sha256": "D32529B612F405BA62D889ACB695494242E1717B3BC0DAC4FDA6A0D2A3A9D3DB",
-        "size": 79780,
+        "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-2.jar",
+        "sha256": "83374781DAF2B82F5D4C14F9AFFBCBD70315ED8278DCDAFA5E9664359551AD51",
+        "size": 81457,
         "main_class": "btn.ibtxi.cosmoteria.Main"
       },
       "libraries": [
@@ -22,13 +22,13 @@
       ]
     },
     {
-      "id": "CM.001-SNAPSHOT-2",
-      "released": "2026-12-29",
+      "id": "CM.001-SNAPSHOT-1",
+      "released": "2026-12-27",
       "java": 17,
       "game": {
-        "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-2.jar",
-        "sha256": "83374781DAF2B82F5D4C14F9AFFBCBD70315ED8278DCDAFA5E9664359551AD51",
-        "size": 81457,
+        "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-1.jar",
+        "sha256": "D32529B612F405BA62D889ACB695494242E1717B3BC0DAC4FDA6A0D2A3A9D3DB",
+        "size": 79780,
         "main_class": "btn.ibtxi.cosmoteria.Main"
       },
       "libraries": [
