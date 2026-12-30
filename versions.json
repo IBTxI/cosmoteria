@@ -1,6 +1,26 @@
 {
-  "latest": "CM.001-SNAPSHOT-2",
+  "latest": "CM.001-SNAPSHOT-3",
   "versions": [
+    {
+      "id": "CM.001-SNAPSHOT-3",
+      "released": "2026-12-30",
+      "java": 17,
+      "game": {
+        "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-3.jar",
+        "sha256": "4FD3AF41E6BDAFC511C4A6293FF821717E8C36D461DBCD12894E279A8BF4ABE1",
+        "size": 148292,
+        "main_class": "btn.ibtxi.cosmoteria.Main"
+      },
+      "libraries": [
+        { "group": "org.joml",  "artifact": "joml",         "version": "1.10.8" },
+        { "group": "org.lwjgl", "artifact": "lwjgl",        "version": "3.3.3" },
+        { "group": "org.lwjgl", "artifact": "lwjgl-glfw",   "version": "3.3.3" },
+        { "group": "org.lwjgl", "artifact": "lwjgl-opengl", "version": "3.3.3" },
+        { "group": "org.lwjgl", "artifact": "lwjgl",        "version": "3.3.3", "classifier": "natives-${platform}" },
+        { "group": "org.lwjgl", "artifact": "lwjgl-glfw",   "version": "3.3.3", "classifier": "natives-${platform}" },
+        { "group": "org.lwjgl", "artifact": "lwjgl-opengl", "version": "3.3.3", "classifier": "natives-${platform}" }
+      ]
+    },
     {
       "id": "CM.001-SNAPSHOT-2",
       "released": "2026-12-29",
