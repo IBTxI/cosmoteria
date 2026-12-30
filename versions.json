@@ -7,7 +7,7 @@
       "java": 17,
       "game": {
         "url": "https://github.com/IBTxI/cosmoteria/raw/refs/heads/main/cosmoteria-CM.001-SNAPSHOT-3.jar",
-        "sha256": "4FD3AF41E6BDAFC511C4A6293FF821717E8C36D461DBCD12894E279A8BF4ABE1",
+        "sha256": "74985536CECB4A5AF6C033716E7DBD64AEECEF32C06FC8555247D45857CFFD84",
         "size": 148292,
         "main_class": "btn.ibtxi.cosmoteria.Main"
       },
